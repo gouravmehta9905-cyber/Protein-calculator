@@ -39,7 +39,7 @@ const foodData = {
     "Green vegetables": { protein: 2, unit: "100g" },
     "Sesame seeds": { protein: 18, unit: "100g" },
   };
-  
+  // container
   let selectedFoods = [];
   const cards = document.querySelectorAll(".card");
   const selectedList = document.createElement("div");
